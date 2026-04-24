@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Translate ML</string>
+    <string name="overlay_help">Point camera at text</string>
+</resources>
